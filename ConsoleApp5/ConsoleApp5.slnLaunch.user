@@ -1,0 +1,27 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "SensorApp\\SensorApp.csproj",
+        "Action": "Start",
+        "DebugTarget": "SensorApp"
+      },
+      {
+        "Path": "ServerApp\\ServerApp.csproj",
+        "Action": "Start",
+        "DebugTarget": "ServerApp"
+      },
+      {
+        "Path": "TempApi\\TempApi.csproj",
+        "Action": "Start",
+        "DebugTarget": "TempApi"
+      },
+      {
+        "Path": "ClientApp\\ClientApp\\ClientApp.csproj",
+        "Action": "Start",
+        "DebugTarget": "ClientApp"
+      }
+    ]
+  }
+]

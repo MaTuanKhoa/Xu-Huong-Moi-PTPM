@@ -1,0 +1,34 @@
+﻿<Window x:Class="ClientApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:sp="clr-namespace:ScottPlot.WPF;assembly=ScottPlot.WPF"
+        xmlns:sys="clr-namespace:System;assembly=mscorlib"
+        Title="Room Temperature Monitor" Height="480" Width="800">
+    <DockPanel>
+        <!-- Thanh chọn thời gian -->
+        <StackPanel Orientation="Horizontal" Margin="8" DockPanel.Dock="Top">
+            <TextBlock Text="From:" VerticalAlignment="Center" Margin="0,0,8,0"/>
+            <DatePicker x:Name="FromDate" SelectedDate="{x:Static sys:DateTime.Today}"/>
+            <TextBlock Text="To:" VerticalAlignment="Center" Margin="16,0,8,0"/>
+            <DatePicker x:Name="ToDate" SelectedDate="{x:Static sys:DateTime.Today}"/>
+            <Button Content="Load" Click="Load_Click" Margin="16,0,0,0"/>
+        </StackPanel>
+        
+        <!-- Hàng hiển thị nhiệt độ realtime dạng text -->
+<StackPanel Orientation="Horizontal" Margin="5">
+    <Button x:Name="RealtimeTextButton"
+            Width="140"
+            Content="Bật realtime text"
+            Click="RealtimeTextButton_Click"
+            Margin="0,0,10,0"/>
+
+    <TextBlock x:Name="RealtimeTextBlock"
+               VerticalAlignment="Center"
+               FontSize="18"
+               Text="Nhiệt độ: -- °C"
+               />
+</StackPanel>
+        <!-- Biểu đồ -->
+        <sp:WpfPlot x:Name="Plot" Margin="8"/>
+    </DockPanel>
+</Window>
