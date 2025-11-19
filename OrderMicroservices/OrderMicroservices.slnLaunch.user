@@ -1,0 +1,31 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "..\\..\\..\\Downloads\\OrderManagementMicroservices\\src\\InventoryService\\InventoryService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\..\\..\\Downloads\\OrderManagementMicroservices\\src\\NotificationService\\NotificationService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\..\\..\\Downloads\\OrderManagementMicroservices\\src\\OrderService\\OrderService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\..\\..\\Downloads\\OrderManagementMicroservices\\src\\PaymentService\\PaymentService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\..\\..\\Downloads\\OrderManagementMicroservices\\src\\ApiGateway\\ApiGateway.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\..\\..\\Downloads\\OrderManagementMicroservices\\src\\ClientApp\\ClientApp.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
