@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Application Title="SimpleProjectManager">
+  <BOModel>
+    <Class Name="SimpleProjectManager.Module.BusinessObjects.Customer" ObjectCaptionFormat="{0:FullName}" />
+  </BOModel>
+  <Options>
+    <LayoutManagerOptions RequiredFieldMark="*" />
+  </Options>
+  <SchemaModules>
+    <SchemaModule Name="SystemModule" Version="25.1.3.0" IsNewNode="True" />
+  </SchemaModules>
+</Application>
